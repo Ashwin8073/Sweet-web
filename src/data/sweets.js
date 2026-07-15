@@ -1,18 +1,18 @@
-import image1 from '../images/Keshar Shrikhand.png';
-import image2 from '../images/Keshar Amrakhand.png';
-import image3 from '../images/Steam Modak.png';
-import image4 from '../images/Fried Modak.png';
-import image5 from '../images/Bhajani Chakli.png';
-import image6 from '../images/Patal Poha Chiwda.png';
-import image7 from '../images/Dry Fruit Laddu.png';
+import image1 from '../images/Keshar-Shrikhand.png';
+import image2 from '../images/Keshar-Amrakhand.png';
+import image3 from '../images/Steam-Modak.png';
+import image4 from '../images/Fried-Modak.png';
+import image5 from '../images/Bhajani-Chakli.png';
+import image6 from '../images/Patal-Poha-Chiwda.png';
+import image7 from '../images/Dry-Fruit-Laddu.png';
 import image8 from '../images/Jamun.png';
 import image9 from '../images/Rasgulla.png';
-import image10 from '../images/Puran Poli.png';
-import image11 from '../images/Misal Pav.png';
-import image12 from '../images/Butter Pav Bhaji.png';
-import image13 from '../images/Cheese Pav Bhaji.png';
-import image14 from '../images/Plain Pav.png';
-import image15 from '../images/Butter Pav.png';
+import image10 from '../images/Puran-Poli.png';
+import image11 from '../images/Misal-Pav.png';
+import image12 from '../images/Butter-Pav-Bhaji.png';
+import image13 from '../images/Cheese-Pav-Bhaji.png';
+import image14 from '../images/Plain-Pav.png';
+import image15 from '../images/Butter-Pav.png';
 
 export const sweets = [
   {
