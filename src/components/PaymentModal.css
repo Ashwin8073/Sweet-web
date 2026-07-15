@@ -1,0 +1,80 @@
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  padding: var(--space-4);
+  background: rgba(8, 5, 13, 0.76);
+}
+
+.payment-modal {
+  position: relative;
+  width: min(100%, 480px);
+  padding: var(--space-6);
+  border-radius: var(--radius-xl);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-modal);
+}
+
+.modal-close {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--color-surface);
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+.payment-modal h2 {
+  margin: 0 0 var(--space-2);
+  font-family: var(--font-display);
+}
+
+.payment-total {
+  margin-bottom: var(--space-4);
+  color: var(--color-muted);
+}
+
+.payment-option {
+  display: flex;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+}
+
+.payment-option.selected {
+  border-color: var(--color-primary);
+  background: var(--color-accent-soft);
+}
+
+.payment-option strong,
+.payment-option small {
+  display: block;
+}
+
+.payment-option small {
+  margin-top: 4px;
+  color: var(--color-muted);
+}
+
+.online-payment-box {
+  margin: var(--space-3) 0;
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--color-warning-soft);
+  color: var(--color-text);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.payment-option input {
+  accent-color: var(--color-primary);
+}

@@ -1,0 +1,52 @@
+.success-popup {
+  width: min(100%, 440px);
+  padding: var(--space-6);
+  border-radius: var(--radius-xl);
+  background: var(--color-surface);
+  text-align: center;
+  box-shadow: var(--shadow-modal);
+}
+
+.success-icon {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  margin: 0 auto var(--space-4);
+  border-radius: 50%;
+  background: var(--color-success);
+  color: white;
+  font-size: 2.2rem;
+  font-weight: 900;
+}
+
+.success-popup h2 {
+  margin: 0 0 var(--space-2);
+  font-family: var(--font-display);
+}
+
+.success-popup > p {
+  color: var(--color-muted);
+  line-height: 1.5;
+}
+
+.success-summary {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  margin: var(--space-4) 0;
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  text-align: left;
+}
+
+.success-summary span {
+  color: var(--color-muted);
+}
+
+.link-button {
+  display: block;
+  margin-top: var(--space-3);
+  text-decoration: none;
+}
